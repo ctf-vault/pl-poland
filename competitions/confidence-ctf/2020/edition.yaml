@@ -1,0 +1,32 @@
+schema_version: '1.0'
+id: confidence-ctf-2020
+competition_id: confidence-ctf
+year: 2020
+name: CONFidence 2020
+status: completed
+verification: verified
+dates:
+  start: '2020-03-14'
+  end: '2020-09-06'
+statistics:
+  participant_count: 120
+  challenge_count: null
+references:
+- title: CTFtime event 1090
+  url: https://ctftime.org/event/1090/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CONFidence/2020/Finals
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 960
+  url: https://ctftime.org/event/960/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CONFidence/2020/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

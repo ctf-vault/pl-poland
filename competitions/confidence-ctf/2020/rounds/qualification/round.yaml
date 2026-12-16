@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: qualification
+competition_id: confidence-ctf
+edition_year: 2020
+division_id: null
+name: Qualifiers
+original_name: 2020 Quals
+sequence: 1
+type: qualification
+delivery: online
+description: null
+dates:
+  start: '2020-03-14'
+  end: '2020-03-15'
+statistics:
+  challenge_count: 3
+  participant_count: 120
+references:
+- title: CTFtime event 960
+  url: https://ctftime.org/event/960/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CONFidence/2020/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null

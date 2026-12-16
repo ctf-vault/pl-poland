@@ -1,0 +1,42 @@
+schema_version: '1.0'
+id: pingctf
+name: pingCTF
+country: PL
+organizer:
+  name: <script>alert("Ping")</script>
+  website: https://pg.edu.pl/
+website: http://ctf.knping.pl/
+description: pingCTF is a capture-the-flag competition organised by <script>alert("Ping")</script>. The archive contains 4 edition(s), from 2022 to 2026.
+metadata:
+  established_year: 2022
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/715/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1769
+  url: https://ctftime.org/event/1769/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1987
+  url: https://ctftime.org/event/1987/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2670
+  url: https://ctftime.org/event/2670/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3147
+  url: https://ctftime.org/event/3147/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/pingCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

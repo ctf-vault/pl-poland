@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: break-the-syntax-ctf
+name: BreakTheSyntax
+country: PL
+organizer:
+  name: PWr Synt@x Err0r
+  website: http://pwr.edu.pl/en/
+website: https://bts2026.wh.edu.pl/
+description: BreakTheSyntax is a capture-the-flag competition organised by PWr Synt@x Err0r. The archive contains 5 edition(s), from 2021 to 2026.
+metadata:
+  established_year: 2021
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/558/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1303
+  url: https://ctftime.org/event/1303/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1677
+  url: https://ctftime.org/event/1677/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1940
+  url: https://ctftime.org/event/1940/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2289
+  url: https://ctftime.org/event/2289/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3137
+  url: https://ctftime.org/event/3137/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BreakTheSyntax
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

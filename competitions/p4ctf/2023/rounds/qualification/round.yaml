@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: qualification
+competition_id: p4ctf
+edition_year: 2023
+division_id: null
+name: Qualifiers
+original_name: 2023 Quals
+sequence: 1
+type: qualification
+delivery: online
+description: null
+dates:
+  start: '2023-05-13'
+  end: '2023-05-14'
+statistics:
+  challenge_count: 10
+  participant_count: 28
+references:
+- title: CTFtime event 1976
+  url: https://ctftime.org/event/1976/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/p4ctf/2023/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null

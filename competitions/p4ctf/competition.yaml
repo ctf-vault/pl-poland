@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: p4ctf
+name: p4ctf
+country: PL
+organizer:
+  name: p4
+  website: null
+website: http://ctf.p4.team/
+description: p4ctf is a capture-the-flag competition organised by p4. The archive contains 2 edition(s), from 2022 to 2023.
+metadata:
+  established_year: 2022
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/280/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1793
+  url: https://ctftime.org/event/1793/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1976
+  url: https://ctftime.org/event/1976/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/p4ctf
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

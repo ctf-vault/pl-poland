@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: confidence-ctf
+name: CONFidence
+country: PL
+organizer:
+  name: p4
+  website: null
+website: https://confidence2020-finals.p4.team/
+description: CONFidence is a capture-the-flag competition organised by p4. The archive contains 1 edition(s), from 2020 to 2020.
+metadata:
+  established_year: 2020
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/280/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 960
+  url: https://ctftime.org/event/960/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1090
+  url: https://ctftime.org/event/1090/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CONFidence
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

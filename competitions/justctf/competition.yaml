@@ -1,0 +1,50 @@
+schema_version: '1.0'
+id: justctf
+name: justCTF
+country: PL
+organizer:
+  name: justCatTheFish
+  website: null
+website: http://2025.justctf.team/
+description: justCTF is a capture-the-flag competition organised by justCatTheFish. The archive contains 6 edition(s), from 2019 to 2025.
+metadata:
+  established_year: 2019
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/399/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 943
+  url: https://ctftime.org/event/943/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1050
+  url: https://ctftime.org/event/1050/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1631
+  url: https://ctftime.org/event/1631/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1930
+  url: https://ctftime.org/event/1930/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2342
+  url: https://ctftime.org/event/2342/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2711
+  url: https://ctftime.org/event/2711/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/justCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

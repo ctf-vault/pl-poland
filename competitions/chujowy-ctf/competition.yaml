@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: chujowy-ctf
+name: Chujowy
+country: PL
+organizer:
+  name: Made In MIM
+  website: null
+website: https://ctftime.org/ctf/484/
+description: Chujowy is a capture-the-flag competition organised by Made In MIM. The archive contains 1 edition(s), from 2020 to 2020.
+metadata:
+  established_year: 2020
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/484/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1087
+  url: https://ctftime.org/event/1087/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Chujowy
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
