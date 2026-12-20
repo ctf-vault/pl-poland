@@ -203,6 +203,26 @@
           "slug": "competitions/break-the-syntax-ctf/2024",
           "status": "completed"
         },
+        "2025": {
+          "archived": false,
+          "name": "BreakTheSyntax 2025",
+          "refs": [
+            {
+              "title": "Break the Syntax CTF 2025",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2749"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/break-the-syntax-ctf/2025",
+          "status": "completed"
+        },
         "2026": {
           "archived": true,
           "category_counts": {
@@ -383,6 +403,31 @@
           "slug": "competitions/dragon-ctf/2018",
           "status": "completed"
         },
+        "2019": {
+          "archived": false,
+          "name": "Dragon 2019",
+          "refs": [
+            {
+              "title": "Teaser Dragon CTF 2019",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/851"
+            },
+            {
+              "title": "Dragon CTF 2019",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/887"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/dragon-ctf/2019",
+          "status": "completed"
+        },
         "2020": {
           "archived": true,
           "category_counts": {
@@ -496,6 +541,26 @@
             }
           ],
           "slug": "competitions/justctf/2019",
+          "status": "completed"
+        },
+        "2020": {
+          "archived": false,
+          "name": "justCTF 2020",
+          "refs": [
+            {
+              "title": "justCTF [*] 2020",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1050"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/justctf/2020",
           "status": "completed"
         },
         "2021": {

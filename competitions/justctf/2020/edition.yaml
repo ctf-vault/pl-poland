@@ -1,0 +1,22 @@
+schema_version: '1.0'
+id: justctf-2020
+competition_id: justctf
+year: 2020
+name: justCTF 2020
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: justCTF [*] 2020
+  url: https://ctftime.org/event/1050
+  type: third_party_archive
+  accessed: '2026-12-19'
+challenge_materials_imported: false
+notes: Edition indexed from confirmed-missing research; challenge materials not archived.
+  CTFtime "justCTF [*] 2020" was held 21-23 May 2021 (delayed 2020 edition); edition
+  label is 2020.

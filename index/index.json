@@ -518,6 +518,21 @@
         },
         {
           "divisions": [],
+          "name": "BreakTheSyntax 2025",
+          "path": "competitions/break-the-syntax-ctf/2025",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/break-the-syntax-ctf/2025/rounds/main"
+            }
+          ],
+          "year": 2025
+        },
+        {
+          "divisions": [],
           "name": "BreakTheSyntax 2026",
           "path": "competitions/break-the-syntax-ctf/2026",
           "rounds": [
@@ -765,6 +780,21 @@
         },
         {
           "divisions": [],
+          "name": "Dragon 2019",
+          "path": "competitions/dragon-ctf/2019",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/dragon-ctf/2019/rounds/main"
+            }
+          ],
+          "year": 2019
+        },
+        {
+          "divisions": [],
           "name": "Dragon 2020",
           "path": "competitions/dragon-ctf/2020",
           "rounds": [
@@ -985,6 +1015,21 @@
             }
           ],
           "year": 2019
+        },
+        {
+          "divisions": [],
+          "name": "justCTF 2020",
+          "path": "competitions/justctf/2020",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/justctf/2020/rounds/main"
+            }
+          ],
+          "year": 2020
         },
         {
           "divisions": [],
